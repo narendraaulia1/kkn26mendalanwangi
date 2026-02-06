@@ -1,0 +1,193 @@
+================================================================================
+WEBSITE KKN DESA SUKOANYAR - PANDUAN PENGGUNAAN
+================================================================================
+
+Terima kasih telah menggunakan template website KKN Desa Sukoanyar!
+Website ini sudah lengkap dengan semua fitur yang Anda minta.
+
+================================================================================
+FITUR-FITUR YANG SUDAH TERSEDIA
+================================================================================
+
+✅ Navbar transparan yang berubah solid saat di-scroll (khusus di Home)
+✅ Navbar solid dengan text gelap di halaman Our Program & Our Team
+✅ Navbar sticky (mengikuti saat scroll)
+✅ Logo di navbar (bisa diganti)
+✅ Hero slider full screen dengan 3 gambar
+✅ Profil desa lengkap
+✅ Link media sosial (Instagram, TikTok, YouTube)
+✅ Halaman Program Kerja dengan 6 program
+✅ Halaman Tim dengan modal pop-up detail anggota
+✅ Link Instagram untuk setiap anggota tim (bisa dihapus)
+✅ Footer dengan logo, medsos, dan Google Maps
+✅ Tombol scroll to top (muncul saat scroll ke bawah)
+✅ Fully responsive (laptop sampai HP kecil)
+✅ Design modern dan minimalis
+
+================================================================================
+STRUKTUR FILE
+================================================================================
+
+index.html      → Halaman Home (profil desa, medsos)
+program.html    → Halaman Our Program (daftar program kerja)
+team.html       → Halaman Our Team (struktur organisasi)
+navbar.js       → Navbar & Footer (dipakai di semua halaman)
+script.js       → Fungsi slider, modal, scroll to top
+style.css       → Semua styling website
+logo.svg        → Logo KKN (ganti dengan logo Anda)
+README.md       → Dokumentasi teknis
+INSTRUKSI.txt   → File ini
+
+================================================================================
+CARA MENGGUNAKAN
+================================================================================
+
+1. GANTI LOGO
+   ----------
+   - Logo saat ini adalah placeholder
+   - Ganti file logo.svg dengan logo PNG/SVG Anda
+   - Atau edit nama file di navbar.js (baris yang ada "logo.svg")
+   - Ukuran rekomendasi: 200x200 px
+
+2. EDIT GAMBAR SLIDER (Hero Section)
+   ----------------------------------
+   - Buka: index.html
+   - Cari bagian: <div class="hero-slider">
+   - Ada 3 slide, ganti URL gambar di tag <img src="...">
+   - Gunakan gambar ukuran besar (minimal 1920x1080) untuk hasil terbaik
+
+3. EDIT INFORMASI TIM
+   -------------------
+   - Buka: team.html
+   - Setiap anggota ada di dalam <div class="team-member">
+   - Ganti:
+     * Nama di <h3>
+     * Jabatan di <p class="position">
+     * Link Instagram di data-ig="..."
+   - Untuk menghapus Instagram, kosongkan: data-ig=""
+
+4. EDIT PROGRAM KERJA
+   -------------------
+   - Buka: program.html
+   - Setiap program ada di <div class="program-card">
+   - Ganti:
+     * Gambar di <img src="...">
+     * Judul di <h3>
+     * Deskripsi di <p>
+     * Tag di <span class="tag">
+
+5. EDIT GOOGLE MAPS
+   -----------------
+   - Buka: navbar.js
+   - Cari: <iframe src="https://www.google.com/maps/embed...">
+   - Cara mendapatkan URL baru:
+     a. Buka Google Maps
+     b. Cari: Desa Sukoanyar, Mendalanwangi
+     c. Klik tombol "Share" / "Bagikan"
+     d. Pilih "Embed a map" / "Sematkan peta"
+     e. Copy kode iframe yang muncul
+     f. Ganti URL di navbar.js
+
+6. EDIT LINK MEDIA SOSIAL
+   -----------------------
+   - Instagram: Ganti @kkn_sukoanyar dengan username Anda
+   - TikTok: Ganti @kkn_sukoanyar dengan username Anda
+   - YouTube: Ganti link channel dengan channel Anda
+   - Link ada di:
+     * index.html (section social)
+     * navbar.js (footer)
+
+7. GANTI WARNA WEBSITE
+   --------------------
+   - Buka: style.css
+   - Lihat bagian paling atas:
+     :root {
+         --primary: #059669;       ← Warna hijau utama
+         --primary-dark: #047857;  ← Hijau gelap
+         --secondary: #0891b2;     ← Warna biru
+         --accent: #f59e0b;        ← Warna kuning/oranye
+     }
+   - Ganti kode warna sesuai selera Anda
+   - Gunakan color picker online untuk memilih warna
+
+================================================================================
+TIPS PENTING
+================================================================================
+
+📸 GAMBAR
+   - Gunakan gambar berkualitas tinggi (tidak blur)
+   - Format: JPG/PNG untuk foto, SVG untuk logo
+   - Compress gambar sebelum upload untuk loading cepat
+   - Tool: tinypng.com atau squoosh.app
+
+📱 TESTING
+   - Test di berbagai device (laptop, tablet, HP)
+   - Test di berbagai browser (Chrome, Firefox, Safari)
+   - Pastikan semua link berfungsi dengan benar
+
+🔗 HOSTING
+   - Upload semua file ke hosting Anda
+   - Pastikan struktur folder tetap sama
+   - Semua file harus dalam 1 folder yang sama
+
+💡 KUSTOMISASI LANJUTAN
+   - Edit text langsung di file HTML
+   - Tambah/kurang anggota tim sesuai kebutuhan
+   - Tambah/kurang program kerja sesuai kebutuhan
+   - Semua sudah responsive otomatis
+
+================================================================================
+FAQ (PERTANYAAN UMUM)
+================================================================================
+
+Q: Bagaimana cara menambah anggota tim?
+A: Copy-paste satu blok <div class="team-member">...</div> di team.html,
+   lalu ganti nama, jabatan, dan foto.
+
+Q: Bagaimana cara menambah program kerja?
+A: Copy-paste satu blok <div class="program-card">...</div> di program.html,
+   lalu ganti judul, deskripsi, dan gambar.
+
+Q: Apakah perlu internet untuk menjalankan?
+A: Ya, karena menggunakan gambar dari Unsplash dan Google Maps.
+   Ganti dengan gambar lokal jika ingin offline.
+
+Q: Bagaimana cara mengubah font?
+A: Edit di style.css, bagian body { font-family: ... }
+
+Q: Kenapa navbar tidak muncul?
+A: Pastikan navbar.js sudah di-load dengan benar di setiap halaman HTML.
+
+Q: Kenapa navbar di Home transparan tapi di halaman lain solid?
+A: Ini sudah diatur otomatis. Di Home navbar transparan agar text slider
+   terlihat jelas, tapi di halaman lain langsung solid agar text navbar
+   mudah dibaca. Ini behavior yang sudah optimal.
+
+Q: Gambar slider tidak muncul?
+A: Periksa URL gambar, pastikan link masih aktif atau ganti dengan
+   gambar lokal Anda.
+
+================================================================================
+SUPPORT
+================================================================================
+
+Jika ada pertanyaan atau masalah:
+- Baca ulang dokumentasi ini dengan teliti
+- Cek console browser (F12) untuk melihat error
+- Pastikan semua file berada dalam 1 folder
+
+================================================================================
+LISENSI
+================================================================================
+
+© 2026 KKN Desa Sukoanyar - Mendalanwangi
+Website ini bebas digunakan dan dimodifikasi untuk keperluan KKN.
+
+================================================================================
+SELAMAT MENGGUNAKAN! 🎉
+================================================================================
+
+Semoga website ini bermanfaat untuk dokumentasi kegiatan KKN Anda!
+Jangan lupa update konten secara berkala dan upload foto-foto kegiatan.
+
+Good luck! 💪

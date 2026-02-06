@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tim KKN - KKN 26 Desa Mendalanwangi</title>
+    <link rel="icon" type="image/svg+xml" href="/logo.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <div id="navbar-container"></div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Tim KKN Kami</h1>
+        <p>Mahasiswa yang berdedikasi untuk pengabdian masyarakat</p>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="container">
+        <!-- Dosen Pembimbing -->
+        <div class="team-category">
+            <h2>Dosen Pembimbing</h2>
+            <div class="team-grid">
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="">
+                    <div class="member-photo">
+                        <img src="https://ui-avatars.com/api/?name=Dr+Pembimbing&size=300&background=2563eb&color=fff" alt="Dr. Nama Dosen">
+                    </div>
+                    <h3>SINDY CAHYA FEBRINA, S.AB., M.M.</h3>
+                    <p class="position">Dosen Pembimbing Lapangan</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pengurus Inti -->
+        <div class="team-category">
+            <h2>Pengurus Inti</h2>
+            <div class="team-grid">
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/ketua">
+                    <div class="member-photo">
+                        <img src="profile/okta.jpeg" alt="Ketua">
+                    </div>
+                    <h3>Oktaviani Muliati</h3>
+                    <p class="position">Ketua</p>
+                </div>
+
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/ketua">
+                    <div class="member-photo">
+                        <img src="profile/pedro.jpeg" alt="Ketua">
+                    </div>
+                    <h3>Pedro Valentino Sewa Si'o</h3>
+                    <p class="position">Wakil Ketua</p>
+                </div>
+
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/sekretaris">
+                    <div class="member-photo">
+                        <img src="profile/octopus.jpeg" alt="Sekretaris">
+                    </div>
+                    <h3>Octopus Megananda Sitompul</h3>
+                    <p class="position">Sekretaris</p>
+                </div>
+
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/sekretaris">
+                    <div class="member-photo">
+                        <img src="profile/nova.jpeg" alt="Sekretaris">
+                    </div>
+                    <h3>Nova Valinda Fitri</h3>
+                    <p class="position">Sekretaris 2</p>
+                </div>
+
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/bendahara">
+                    <div class="member-photo">
+                        <img src="profile/icha.jpeg" alt="Bendahara">
+                    </div>
+                    <h3>Patricia Angelica Hartini</h3>
+                    <p class="position">Bendahara</p>
+                </div>
+
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/bendahara">
+                    <div class="member-photo">
+                        <img src="profile/dinda.jpeg" alt="Bendahara">
+                    </div>
+                    <h3>Ni Gusti Putu Adinda Putri Aurania</h3>
+                    <p class="position">Bendahara 2</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divisi Humas -->
+        <div class="team-category">
+            <h2>Divisi Humas</h2>
+            <div class="team-grid">
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/koordinator.pendidikan">
+                    <div class="member-photo">
+                        <img src="profile/neha.jpeg" alt="Koordinator Pendidikan">
+                    </div>
+                    <h3>Neha Ayu Permadhani Putri</h3>
+                    <p class="position">Koordinator Divisi Humas</p>
+                </div>
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/anggota1">
+                    <div class="member-photo">
+                        <img src="profile/anto.jpeg" alt="Anggota">
+                    </div>
+                    <h3>Oktavianto</h3>
+                    <p class="position">Anggota 1</p>
+                </div>
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/anggota2">
+                    <div class="member-photo">
+                        <img src="profile/eva.jpeg" alt="Anggota">
+                    </div>
+                    <h3>Nescelia Evanila Hosiana Manibuy</h3>
+                    <p class="position">Anggota 2</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divisi Perkab -->
+        <div class="team-category">
+            <h2>Divisi Perkap</h2>
+            <div class="team-grid">
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/koordinator.umkm">
+                    <div class="member-photo">
+                        <img src="profile/ali.jpeg" alt="Koordinator UMKM">
+                    </div>
+                    <h3>Muhammad Khaidar Ali</h3>
+                    <p class="position">Koordinator Divisi Perkap</p>
+                </div>
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/anggota5">
+                    <div class="member-photo">
+                        <img src="profile/rendra.jpeg" alt="Anggota">
+                    </div>
+                    <h3>Muhammad Narendra Aulia Jati</h3>
+                    <p class="position">Anggota</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divisi Acara -->
+        <div class="team-category">
+            <h2>Divisi Acara</h2>
+            <div class="team-grid">
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/koordinator.lingkungan">
+                    <div class="member-photo">
+                        <img src="profile/nazza.jpeg" alt="Koordinator Lingkungan">
+                    </div>
+                    <h3>Nazza Rofiun Nabilah</h3>
+                    <p class="position">Koordinator Divisi Acara</p>
+                </div>
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/anggota3">
+                    <div class="member-photo">
+                        <img src="profile/ones.jpeg" alt="Anggota">
+                    </div>
+                    <h3>Onesimus Juruhapa</h3>
+                    <p class="position">Anggota 1</p>
+                </div>
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/anggota4">
+                    <div class="member-photo">
+                        <img src="profile/oliv.jpeg" alt="Anggota">
+                    </div>
+                    <h3>Oliva Klara Laham</h3>
+                    <p class="position">Anggota 2</p>
+                </div>
+            </div>
+        </div>
+
+        
+
+        <!-- Divisi Dokumentasi -->
+        <div class="team-category">
+            <h2>Divisi PDD</h2>
+            <div class="team-grid">
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/koordinator.dokumentasi">
+                    <div class="member-photo">
+                        <img src="profile/pedro.jpeg" alt="Koordinator Dokumentasi">
+                    </div>
+                    <h3>Pedro Valentino Sewa Si'o</h3>
+                    <p class="position">Koordinator Divisi PDD</p>
+                </div>
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/anggota7">
+                    <div class="member-photo">
+                        <img src="profile/rifky.jpeg" alt="Anggota">
+                    </div>
+                    <h3>Permana Rifky Anugrah</h3>
+                    <p class="position">Anggota 1</p>
+                </div>
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/anggota8">
+                    <div class="member-photo">
+                        <img src="profile/" alt="Anggota">
+                    </div>
+                    <h3>Oscar Andreas Netanyahu Beneng</h3>
+                    <p class="position">Anggota 2</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="team-category">
+            <h2>Divisi Konsumsi</h2>
+            <div class="team-grid">
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/koordinator.dokumentasi">
+                    <div class="member-photo">
+                        <img src="profile/nopi.jpeg" alt="Koordinator Dokumentasi">
+                    </div>
+                    <h3>Octavieni Fitria Andi Noviati</h3>
+                    <p class="position">Koordinator Divisi Konsumsi</p>
+                </div>
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/anggota7">
+                    <div class="member-photo">
+                        <img src="profile/krisna.jpeg" alt="Anggota">
+                    </div>
+                    <h3>Muhammad Krisna Bagus Pramadita</h3>
+                    <p class="position">Anggota 1</p>
+                </div>
+                <div class="team-member" onclick="showMemberDetail(this)" data-ig="https://instagram.com/anggota8">
+                    <div class="member-photo">
+                        <img src="profile/ertin.jpeg" alt="Anggota">
+                    </div>
+                    <h3>Noberta Nirmala Sari Lamar</h3>
+                    <p class="position">Anggota 2</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Member Detail Modal -->
+    <div id="memberModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeMemberDetail()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-photo">
+                    <img id="modalPhoto" src="" alt="">
+                </div>
+                <h2 id="modalName"></h2>
+                <p id="modalPosition" class="modal-position"></p>
+                <a id="modalInstagram" href="" target="_blank" class="instagram-button">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    Lihat Instagram
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer-container"></div>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" onclick="scrollToTop()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="navbar.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
