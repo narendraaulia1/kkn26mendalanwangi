@@ -1,21 +1,38 @@
 // Navbar HTML
 const navbarHTML = `
 <nav id="navbar">
-    <div class="nav-container">
-        <a href="/" class="nav-logo">
-            <img src="logo.svg" alt="Logo KKN 26 Mendalanwangi" id="logo-img">
-            <span>KKN 26 Mendalanwangi</span>
-        </a>
-        <div class="nav-toggle" id="navToggle">
-            <span></span>
-            <span></span>
-            <span></span>
+    <div class="nav-wrapper">
+        <!-- Desktop Navigation -->
+        <div class="nav-desktop">
+            <a href="/" class="nav-logo-box">
+                <img src="logo.svg" alt="Logo KKN 26 Mendalanwangi" id="logo-img">
+                <span>KKN 26</span>
+            </a>
+            <div class="nav-menu-box">
+                <a href="/" class="nav-link">Home</a>
+                <a href="program.html" class="nav-link">Our Program</a>
+                <a href="team.html" class="nav-link">Our Team</a>
+            </div>
         </div>
-        <ul class="nav-menu" id="navMenu">
-            <li><a href="/" class="nav-link">Home</a></li>
-            <li><a href="program.html" class="nav-link">Our Program</a></li>
-            <li><a href="team.html" class="nav-link">Our Team</a></li>
-        </ul>
+        
+        <!-- Mobile Navigation -->
+        <div class="nav-mobile">
+            <a href="/" class="nav-logo-mobile">
+                <img src="logo.svg" alt="Logo KKN 26 Mendalanwangi">
+                <span>KKN 26 Mendalanwangi</span>
+            </a>
+            <div class="mobile-tabs">
+                <a href="/" class="mobile-tab">
+                    <span>Home</span>
+                </a>
+                <a href="program.html" class="mobile-tab">
+                    <span>Program</span>
+                </a>
+                <a href="team.html" class="mobile-tab">
+                    <span>Team</span>
+                </a>
+            </div>
+        </div>
     </div>
 </nav>
 `;
@@ -62,7 +79,7 @@ const footerHTML = `
             <div class="footer-section">
                 <h4>Peta Lokasi</h4>
                 <div class="footer-map">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d987.6338338681023!2d112.60004892075938!3d-8.046745885793282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e789d72011b3ed9%3A0x2a411162b89be44d!2sSDN%20Mendalanwangi%2002%20No.%201069!5e0!3m2!1sid!2sid!4v1770305644183!5m2!1sid!2sid" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d246.9086314466006!2d112.60058848252868!3d-8.04646194820449!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sid!2sid!4v1770564081440!5m2!1sid!2sid" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
                 </div>
             </div>
         </div>
@@ -95,9 +112,8 @@ document.addEventListener('DOMContentLoaded', function() {
 // Navbar functionality
 function initNavbar() {
     const navbar = document.getElementById('navbar');
-    const navToggle = document.getElementById('navToggle');
-    const navMenu = document.getElementById('navMenu');
     const navLinks = document.querySelectorAll('.nav-link');
+    const mobileTabs = document.querySelectorAll('.mobile-tab');
     
     // Check current page
     const currentPage = window.location.pathname.split('/').pop() || 'index.html';
@@ -108,46 +124,33 @@ function initNavbar() {
         navbar.classList.add('solid-nav');
     }
     
-    // Mobile menu toggle
-    if (navToggle) {
-        navToggle.addEventListener('click', function() {
-            navMenu.classList.toggle('active');
-            navToggle.classList.toggle('active');
-        });
-    }
-    
-    // Close mobile menu when clicking a link
-    navLinks.forEach(link => {
-        link.addEventListener('click', function() {
-            navMenu.classList.remove('active');
-            navToggle.classList.remove('active');
-        });
+    // Navbar scroll effect
+    window.addEventListener('scroll', function() {
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
     });
     
-    // Navbar scroll effect - only for home page (transparent to solid)
-    if (isHomePage) {
-        window.addEventListener('scroll', function() {
-            if (window.scrollY > 50) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
-            }
-        });
-    } else {
-        // For other pages, add scrolled class on scroll for shadow effect
-        window.addEventListener('scroll', function() {
-            if (window.scrollY > 50) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
-            }
-        });
-    }
-    
-    // Set active link based on current page
+    // Set active link for desktop
     navLinks.forEach(link => {
-        if (link.getAttribute('href') === currentPage) {
+        const href = link.getAttribute('href');
+        if (href === currentPage || (href === '/' && (currentPage === 'index.html' || currentPage === ''))) {
             link.classList.add('active');
         }
     });
+    
+    // Set active tab for mobile
+    mobileTabs.forEach(tab => {
+        const href = tab.getAttribute('href');
+        if (href === currentPage || (href === '/' && (currentPage === 'index.html' || currentPage === ''))) {
+            tab.classList.add('active');
+        }
+    });
+}
+
+// Mobile popup navigation - removed as we now use inline tabs
+function initMobilePopup() {
+    // This function is no longer needed
 }

@@ -14,20 +14,65 @@
     <!-- Page Header -->
     <section class="page-header">
         <h1>Program Kerja KKN</h1>
-        <p>Berbagai program pemberdayaan masyarakat Desa Mendalanwangi</p>
+        <p>Berbagai program pemberdayaan masyarakat Dusun Sukoanyar</p>
     </section>
 
     <!-- Programs Section -->
     <section id="programs" class="container">
         <div class="programs-grid">
             <!-- Program 1 -->
-            <div class="program-card">
+            <div class="program-card" onclick="openProgramModal('program1')">
                 <div class="program-image">
-                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&h=600&fit=crop" alt="Literasi Pendidikan">
+                    <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800&h=600&fit=crop" alt="Pemilahan Sampah">
                 </div>
                 <div class="program-content">
-                    <h3>Literasi Pendidikan Anak</h3>
-                    <p>Program bimbingan belajar dan literasi untuk anak-anak desa guna meningkatkan minat baca dan kemampuan akademik. Kegiatan meliputi les tambahan, pojok baca, dan dongeng edukatif yang dilaksanakan rutin setiap minggu di balai desa.</p>
+                    <h3>🌱 Pemilahan Sampah Organik & Anorganik</h3>
+                    <p>Mengajak masyarakat memilah sampah rumah tangga untuk menjaga lingkungan tetap bersih dan mempermudah pengolahan sampah di desa.</p>
+                    <div class="program-meta">
+                        <span class="tag">Lingkungan</span>
+                        <span class="tag">Rutin</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Program 2 -->
+            <div class="program-card" onclick="openProgramModal('program2')">
+                <div class="program-image">
+                    <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=800&h=600&fit=crop" alt="Pembuatan Kompos">
+                </div>
+                <div class="program-content">
+                    <h3>♻️ Pembuatan Kompos dari Sampah Organik</h3>
+                    <p>Memanfaatkan sampah dapur dan sisa tanaman menjadi pupuk kompos yang berguna untuk pertanian warga.</p>
+                    <div class="program-meta">
+                        <span class="tag">Lingkungan</span>
+                        <span class="tag">Berkelanjutan</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Program 3 -->
+            <div class="program-card" onclick="openProgramModal('program3')">
+                <div class="program-image">
+                    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop" alt="Cermin Cembung">
+                </div>
+                <div class="program-content">
+                    <h3>🚧 Pemasangan Cermin Cembung di Area Belokan</h3>
+                    <p>Meningkatkan keselamatan pengguna jalan dengan memasang cermin cembung di titik rawan kecelakaan.</p>
+                    <div class="program-meta">
+                        <span class="tag">Keselamatan</span>
+                        <span class="tag">Infrastruktur</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Program 4 -->
+            <div class="program-card" onclick="openProgramModal('program4')">
+                <div class="program-image">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&h=600&fit=crop" alt="Mengajar">
+                </div>
+                <div class="program-content">
+                    <h3>📚 Kegiatan Mengajar di Sekolah Dasar</h3>
+                    <p>Membantu kegiatan belajar mengajar melalui pembelajaran kreatif, permainan edukatif, dan motivasi belajar.</p>
                     <div class="program-meta">
                         <span class="tag">Pendidikan</span>
                         <span class="tag">Mingguan</span>
@@ -35,82 +80,35 @@
                 </div>
             </div>
 
-            <!-- Program 2 -->
-            <div class="program-card">
-                <div class="program-image">
-                    <img src="https://images.unsplash.com/photo-1556740758-90de374c12ad?w=800&h=600&fit=crop" alt="Pemberdayaan UMKM">
-                </div>
-                <div class="program-content">
-                    <h3>Pemberdayaan UMKM Desa</h3>
-                    <p>Pelatihan kewirausahaan dan digitalisasi UMKM untuk meningkatkan pemasaran produk lokal. Program ini mencakup workshop packaging, fotografi produk, dan pemasaran online melalui media sosial dan marketplace.</p>
-                    <div class="program-meta">
-                        <span class="tag">Ekonomi</span>
-                        <span class="tag">Workshop</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Program 3 -->
-            <div class="program-card">
-                <div class="program-image">
-                    <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800&h=600&fit=crop" alt="Kebersihan Lingkungan">
-                </div>
-                <div class="program-content">
-                    <h3>Kebersihan & Lingkungan</h3>
-                    <p>Gerakan bersih desa dan edukasi pengelolaan sampah yang berkelanjutan. Termasuk pembuatan bank sampah, komposting, dan kampanye reduce-reuse-recycle untuk menciptakan lingkungan desa yang lebih sehat dan bersih.</p>
-                    <div class="program-meta">
-                        <span class="tag">Lingkungan</span>
-                        <span class="tag">Bulanan</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Program 4 -->
-            <div class="program-card">
-                <div class="program-image">
-                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop" alt="Digitalisasi Desa">
-                </div>
-                <div class="program-content">
-                    <h3>Digitalisasi Informasi Desa</h3>
-                    <p>Pembuatan website desa dan sistem informasi digital untuk meningkatkan transparansi dan aksesibilitas informasi. Program ini juga mencakup pelatihan penggunaan teknologi untuk aparat desa dan masyarakat umum.</p>
-                    <div class="program-meta">
-                        <span class="tag">Teknologi</span>
-                        <span class="tag">Berkelanjutan</span>
-                    </div>
-                </div>
-            </div>
-
             <!-- Program 5 -->
-            <div class="program-card">
+            <div class="program-card" onclick="openProgramModal('program5')">
                 <div class="program-image">
-                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=600&fit=crop" alt="Kesehatan Masyarakat">
+                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=800&h=600&fit=crop" alt="Sosialisasi">
                 </div>
                 <div class="program-content">
-                    <h3>Penyuluhan Kesehatan Masyarakat</h3>
-                    <p>Program edukasi kesehatan, pola hidup sehat, dan pencegahan penyakit. Kegiatan meliputi posyandu, senam sehat, penyuluhan gizi, dan pemeriksaan kesehatan gratis bekerjasama dengan puskesmas setempat.</p>
+                    <h3>🏡 Sosialisasi & Edukasi Masyarakat</h3>
+                    <p>Melakukan sosialisasi mengenai berbagai program dan pentingnya menjaga lingkungan serta membangun desa bersama.</p>
                     <div class="program-meta">
-                        <span class="tag">Kesehatan</span>
-                        <span class="tag">Rutin</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Program 6 -->
-            <div class="program-card">
-                <div class="program-image">
-                    <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=800&h=600&fit=crop" alt="Seni Budaya">
-                </div>
-                <div class="program-content">
-                    <h3>Pelestarian Seni & Budaya Lokal</h3>
-                    <p>Revitalisasi seni dan budaya tradisional desa melalui pelatihan tari, musik tradisional, dan kerajinan lokal. Program ini bertujuan melestarikan warisan budaya dan meningkatkan kebanggaan masyarakat terhadap budaya lokal.</p>
-                    <div class="program-meta">
-                        <span class="tag">Budaya</span>
+                        <span class="tag">Sosial</span>
                         <span class="tag">Event</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- Program Modal -->
+    <div id="programModal" class="program-modal">
+        <div class="program-modal-overlay" onclick="closeProgramModal()"></div>
+        <div class="program-modal-content">
+            <button class="program-modal-close" onclick="closeProgramModal()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
 
     <!-- Footer -->
     <div id="footer-container"></div>
@@ -124,5 +122,6 @@
 
     <script src="navbar.js"></script>
     <script src="script.js"></script>
+    <script src="program-modal.js"></script>
 </body>
 </html>
